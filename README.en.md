@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Repository Merged & Archived**: Starting with **KNet v0.9.0**, KNet Console has been merged (with full Git history preserved) into **[kongjue/knet](https://github.com/kongjue/knet)** under [`src/console/`](https://github.com/kongjue/knet/tree/main/src/console) (standard MIT license) and is embedded directly into the unified single-binary system image.
+>
+> Please submit all new Issues, PRs, and follow releases at **[kongjue/knet](https://github.com/kongjue/knet)**. This repository is archived read-only for historical releases.
+
 <div align="center">
 
 <picture>

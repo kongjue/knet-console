@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **仓库已合并并归档**：自 **KNet v0.9.0** 起，KNet Console 已完整保留提交历史并合并至主仓库 **[kongjue/knet](https://github.com/kongjue/knet)** 的 [`src/console/`](https://github.com/kongjue/knet/tree/main/src/console) 目录（标准 MIT 许可），并预压缩内置进单一系统安装包。
+>
+> 后续所有界面开发、Issue、PR 与 Release 发布请统一前往 **[kongjue/knet](https://github.com/kongjue/knet)**；本仓库仅保留历史版本记录与旧版发行资产，已归档为只读状态。
+
 <div align="center">
 
 <picture>
